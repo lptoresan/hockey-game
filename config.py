@@ -22,7 +22,7 @@ BALL_BASE_SPEED = 420.0
 
 # Game timing
 FRAMES_PER_SECOND = 60
-GAME_DURATION = 120 # seconds
+GAME_DURATION = 180 # seconds
 
 # Physics
 MAX_BALL_SPEED = 650.0
